@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Data and Logs
+*.tif
+*.tiff
+*.img
+*.dat
+*.log
+*.pdf
+*.zip
+*.tar.gz
+
+# Directories containing large data
+L3A_20240112_신구대_식물원/
+L3A_관악산_원본/
+남한산성/
+
+# IDE
+.vscode/
+.idea/
+
+# UI
+untitled.ui
